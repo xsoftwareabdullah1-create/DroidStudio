@@ -1,0 +1,8 @@
+{
+  "name": "DroidStudio",
+  "description": "DroidStudio \u2014 mobile Android development workspace with code editor, visual designer, emulator tools, and Studio Bot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
